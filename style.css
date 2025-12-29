@@ -23,6 +23,7 @@
 	--primary-color: var(--gruvbox-blue);
 	--body-font-family: monospace;
 	--text-color: var(--gruvbox-fg);
+	--input-text-color: var(--gruvbox-fg);
 	--body-color: var(--gruvbox-bg);
 	--primary-text-color: var(--gruvbox-green2);
 	--alternative-color: var(--gruvbox-yellow2);
@@ -31,6 +32,8 @@
 	--bookmark-actions-color: var(--gruvbox-fg4);
 	--bookmark-title-weight: bold;
 	--primary-border-color: var(--gruvbox-bg4);
+	--btn-primary-hover-bg-color: var(--gruvbox-blue2);
+	--focus-outline: 2px solid var(--gruvbox-blue);
 }
 
 .ldk-selected {
@@ -47,4 +50,8 @@
 
 .app-logo {
 	display: none;
+}
+
+header .app-name {
+	margin-left: 0;
 }
