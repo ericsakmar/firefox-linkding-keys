@@ -1,0 +1,7 @@
+/* highlight the currently selected bookmark */
+.ldk-selected {
+	background: rgba(173, 171, 247, 0.12);
+	border-left: 3px solid #adabf7;
+	padding-left: 0.5rem;
+	padding-right: 0.5rem;
+}

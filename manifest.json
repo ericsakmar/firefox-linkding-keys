@@ -1,0 +1,24 @@
+{
+	"manifest_version": 2,
+	"name": "Linkding Keys",
+	"version": "1.0.0",
+	"description": "Vim-like keyboard nav for self-hosted linkding",
+	"permissions": ["activeTab"],
+	"content_scripts": [
+		{
+			"matches": ["*://*/bookmarks*", "*://*/?q=*"],
+			"js": ["content.js"],
+			"css": ["styles.css"],
+			"run_at": "document_end"
+		}
+	],
+	"browser_specific_settings": {
+		"gecko": {
+			"id": "@linkding-keys",
+			"strict_min_version": "100.0",
+			"data_collection_permissions": {
+				"required": ["none"]
+			}
+		}
+	}
+}
