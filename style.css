@@ -1,0 +1,50 @@
+:root {
+	--gruvbox-bg: #282828;
+	--gruvbox-bg1: #3c3836;
+	--gruvbox-bg2: #504945;
+	--gruvbox-bg3: #665c54;
+	--gruvbox-bg4: #7c6f64;
+	--gruvbox-red: #cc241d;
+	--gruvbox-green: #98971a;
+	--gruvbox-green2: #b8bb26;
+	--gruvbox-yellow: #d79921;
+	--gruvbox-yellow2: #fabd2f;
+	--gruvbox-blue: #458588;
+	--gruvbox-blue2: #38a598;
+	--gruvbox-purple: #b16286;
+	--gruvbox-aqua: #689d6a;
+	--gruvbox-gray: #a89984;
+	--gruvbox-fg: #ebdbb2;
+	--gruvbox-fg1: #ebdbb2;
+	--gruvbox-fg2: #d5c4a1;
+	--gruvbox-fg3: #bdae93;
+	--gruvbox-fg4: #a89984;
+
+	--primary-color: var(--gruvbox-blue);
+	--body-font-family: monospace;
+	--text-color: var(--gruvbox-fg);
+	--body-color: var(--gruvbox-bg);
+	--primary-text-color: var(--gruvbox-green2);
+	--alternative-color: var(--gruvbox-yellow2);
+	--alternative-color-dark: var(--gruvbox-yellow);
+	--error-color: var(--gruvbox-red);
+	--bookmark-actions-color: var(--gruvbox-fg4);
+	--bookmark-title-weight: bold;
+	--primary-border-color: var(--gruvbox-bg4);
+}
+
+.ldk-selected {
+	background-color: var(--gruvbox-bg1);
+	box-shadow:
+		-3px 0px 0px var(--gruvbox-bg),
+		-6px 0px 0px var(--gruvbox-bg1);
+	padding-left: 4px;
+	padding-right: 4px;
+	margin-left: 6px;
+	scroll-margin-top: 100px;
+	scroll-margin-bottom: 100px;
+}
+
+.app-logo {
+	display: none;
+}
